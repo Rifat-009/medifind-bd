@@ -19,7 +19,7 @@ import { CorrectionModal } from '@/components/CorrectionModal';
 import { LocationControl } from '@/components/LocationControl';
 import { BANGLADESH_DIVISIONS, COPY } from '@/i18n/translations';
 import { haversineDistanceKm } from '@/lib/utils';
-import heroVisualImg from '@/assets/images/medifind_hero_visual_1798573905577.jpg';
+import heroVisualImg from '@/assets/images/medifind_medical_hero_1798576594400.jpg';
 import type { Facility } from '@/types/database';
 
 export default function HomePage() {
@@ -265,13 +265,13 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Clean Architectural Map Artwork (no fake hospital photos) */}
+            {/* Clean Medical Illustration (no fake hospital photos) */}
             <div className="lg:col-span-5">
               <div className="rounded-xl overflow-hidden border border-slate-200 bg-[#EEF5FC] aspect-[16/10] flex items-center justify-center">
                 {!heroImgFailed ? (
                   <img
                     src={heroVisualImg}
-                    alt="Minimalist architectural healthcare discovery map illustration representing Bangladesh"
+                    alt="Clean isometric medical illustration showing a hospital building with a medical cross, stethoscope, location pin, blood donation drop, ECG wave, and verified health shield"
                     referrerPolicy="no-referrer"
                     onError={() => setHeroImgFailed(true)}
                     className="w-full h-full object-cover"
