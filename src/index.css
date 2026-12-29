@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-bengali: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-med-blue: #0b63ce;
+  --color-med-blue-hover: #094fa6;
+  --color-med-blue-soft: #eef5fc;
+  --color-med-green: #0f9d75;
+  --color-med-green-soft: #ecfdf5;
+  --color-med-red: #c81e1e;
+  --color-med-red-soft: #fef2f2;
+  --color-med-amber: #b45309;
+  --color-med-amber-soft: #fffbeb;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #0f172a;
+    background-color: #f8fafc;
+  }
+
+  html[lang="bn"] {
+    font-family: var(--font-bengali);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0b63ce;
+    outline-offset: 2px;
+  }
+}
+
+/* Ensure Leaflet panes never overlap sticky navigation or modals */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.14), 0 4px 10px -6px rgba(15, 23, 42, 0.08);
+  padding: 2px;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+}
